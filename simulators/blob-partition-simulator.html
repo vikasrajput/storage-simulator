@@ -57,8 +57,8 @@
     }
   </style>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio-theme.js"></script>
+  <link rel="stylesheet" href="portfolio.css?v=2">
+  <script src="portfolio-theme.js?v=2"></script>
 </head>
 <body>
   <header class="utility-masthead">
@@ -68,14 +68,33 @@
       <p class="utility-masthead-tagline">Cloud | Data &amp; AI | Engineering Leadership</p>
       <nav aria-label="Portfolio navigation">
         <a href="https://vikasrajput.github.io/"><i class="fas fa-home" aria-hidden="true"></i> Home</a>
-        <a href="https://vikasrajput.github.io/presentation/"><i class="fas fa-chalkboard-user" aria-hidden="true"></i> Presentations</a>
-        <a href="https://vikasrajput.github.io/utility/"><i class="fas fa-toolbox" aria-hidden="true"></i> Utilities</a>
         <a href="https://vikasrajput.github.io/about/"><i class="fas fa-user" aria-hidden="true"></i> About</a>
+        <a href="https://vikasrajput.github.io/utility/"><i class="fas fa-toolbox" aria-hidden="true"></i> Utilities</a>
+        <a href="https://vikasrajput.github.io/presentation/"><i class="fas fa-chalkboard-user" aria-hidden="true"></i> Presentations</a>
       </nav>
+      <div class="utility-masthead-bottom">
+        <details class="utility-theme-control">
+          <summary aria-label="Change theme"><i class="fas fa-gear" aria-hidden="true"></i></summary>
+          <div class="utility-theme-options" role="group" aria-label="Theme options">
+            <button type="button" data-theme-mode="light">Light</button>
+            <button type="button" data-theme-mode="dark">Dark</button>
+            <button type="button" data-theme-mode="system">System</button>
+          </div>
+        </details>
+        <span class="utility-icon-border" aria-hidden="true"></span>
+        <a href="https://github.com/vikasrajput" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/rajputsvikas" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://vikasrajput.github.io/feed.xml" aria-label="RSS"><i class="fas fa-rss" aria-hidden="true"></i></a>
+      </div>
     </div>
   </header>
   <div class="wrapper">
-    <a class="back-link" href="index.html">← Back to All Simulators</a>
+    <nav class="utility-breadcrumb" aria-label="Breadcrumb">
+      <a href="https://vikasrajput.github.io/">Home</a><span aria-hidden="true">›</span>
+      <a href="https://vikasrajput.github.io/utility/">Utilities</a><span aria-hidden="true">›</span>
+      <a href="index.html">Azure Storage – Partition Strategy Simulators</a><span aria-hidden="true">›</span>
+      <span>Blob Storage Simulator</span>
+    </nav>
     <h1>Azure Blob Storage – Partition Strategy Simulator</h1>
 
     <div class="sim-container">
