@@ -26,6 +26,8 @@ The brutal part: **you won't catch this in dev or staging.** It only surfaces at
 
 Each simulator validates inputs against real Azure service limits, produces interactive visualizations, and generates actionable recommendations specific to your configuration.
 
+The shared sidebar links to the main portfolio. Its theme follows the main site's saved preference or the system setting.
+
 ## Why This Matters for Engineering Teams
 
 - **Shift-left on performance design.** Partition strategy is a day-zero architecture decision that's expensive to change later. Validate a design in 30 seconds instead of discovering problems in production.
